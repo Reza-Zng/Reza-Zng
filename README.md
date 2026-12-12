@@ -10,5 +10,3 @@
 ![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
 ![RDKit](https://img.shields.io/badge/RDKit-2D3748?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![COMSOL](https://img.shields.io/badge/COMSOL-368CCB?style=flat-square)
-![Aspen HYSYS](https://img.shields.io/badge/Aspen%20HYSYS-00695C?style=flat-square)
