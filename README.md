@@ -1,9 +1,10 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reza-zangeneh-88405b27a)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:reza.zng.80@gmail.com)
 
-- 🎓 **M.Sc. Student** in Chemical Engineering
-- 🔬 Research Focus: **Machine Learning Applications in Catalytic Water Treatment Processes**
-- 💻 Tech Stack: **Python**, **Git**, **Machine Learning & Neural Networks**
+- **Education:** M.Sc. in Chemical Engineering, Sharif University of Technology
+- **Research Focus:** Machine learning for photocatalytic degradation of antibiotics using MOF- and LDH-based catalysts
+- **Technical Skills:** Python, scikit-learn, CatBoost, SHAP, RDKit, Git
+- **Research Interests:** Data-driven catalysis and process optimization (seeking PhD opportunities)
 
 ### Languages & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
